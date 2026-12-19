@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F2027,50:203A43,100:2C5364&text=Chandan%20Verma&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20B.Tech%20CSE%20Student&descAlignY=56"/>
+
 
 </div>
 <h1 align="center">Hi 👋, I'm Chandan Verma</h1>
@@ -34,7 +34,7 @@
 - ⚡ Fun fact: **I am single** 😜  
 - 💻 Interested in **web app Development, AI, and Problem Solving**  
 - 🌱 Currently learning **DSA and **  
-- 🚀 Building real-world projects using **React & Next.js**  
+- 🚀 Building real-world projects using ** flutter, Next.js and firebse **  
 - 📫 Reach me at: **chaandanverma@gmail.com**
 
 ---
