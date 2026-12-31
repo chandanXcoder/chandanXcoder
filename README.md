@@ -1,71 +1,60 @@
-
-<div align="center">
-
-
-
-</div>
 <h1 align="center">Hi 👋, I'm Chandan Verma</h1>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+  <a href="https://chxndans.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FFA500&center=true&vCenter=true&width=620&lines=Full-stack+web+%26+mobile+developer;I+build+products+that+actually+ship;Next.js+%C2%B7+TypeScript+%C2%B7+Flutter+%C2%B7+Firebase" alt="Full-stack web and mobile developer. I build products that actually ship." />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chandanXcoder&color=FFA500&style=flat-square" />
+  <a href="https://chxndans.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FFA500?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/chandan-verma-5b3b0337b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:chaandanverma@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+I'm a B.Tech CSE student at Invertis University, Bareilly. I like finding small everyday problems around me and shipping something that fixes them, from a hostel mess menu to leaked `.env` files.
+
+**Open to internships, freelance work and full-time roles.**
 
 ---
 
-## 📊 GitHub Stats:
+## 🚀 Things I've built
+
+### 🔐 [EnvDrop](https://github.com/chandanXcoder/EnvDrop)
+**Stop pasting `.env` files into WhatsApp.** A VS Code extension and CLI that share secrets through end-to-end encrypted links which expire and burn after reading. The server only ever sees ciphertext.
+
+`TypeScript` `VS Code API` `Cloudflare Workers` `WebCrypto` `Docker`
+
+### 🍽️ [Invertis Mess](https://play.google.com/store/apps/details?id=com.invertismess.chandan)
+**What's in the mess today?** An Android app for hostel students with the weekly menu, automatic meal-time notifications and direct feedback to the mess team. Live on Google Play with **500+ downloads**.
+
+`Flutter` `Firebase Auth` `Firestore` `Cloud Functions` `FCM`
+
+### 🎨 [My portfolio](https://chxndans.vercel.app)
+**A portfolio with a real backend.** Call bookings that can't be double-booked, an admin panel and email alerts. It's open source, so [fork it and make it yours](https://github.com/chandanXcoder/chxndans).
+
+`Next.js` `React` `Tailwind CSS` `GSAP` `Supabase`
+
+---
+
+## 🛠️ Tech I work with
+
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chandanXcoder&theme=tokyonight" />
-  <img src="https://streak-stats.demolab.com/?user=chandanXcoder&theme=tokyonight&hide_border=true" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,flutter,dart,nodejs,firebase,supabase,mongodb,python,c,docker,git,vscode&perline=8" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Flutter, Dart, Node.js, Firebase, Supabase, MongoDB, Python, C, Docker, Git, VS Code" />
 </p>
 
-<!-- <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandanXcoder&layout=compact&theme=tokyonight&hide_border=true" />
-</p> -->
+🌱 Currently sharpening my **DSA**.
 
 ---
 
-## 👨‍💻 About Me
-- 👨‍💻 I’m **chandanXcoder**, a passionate coder and learner.
-- 😄 Pronouns: **He/Him**
-- ⚡ Fun fact: **I am single** 😜  
-- 💻 Interested in **web app Development, AI, and Problem Solving**  
-- 🌱 Currently learning **DSA and **  
-- 🚀 Building real-world projects using ** flutter, Next.js and firebse **  
-- 📫 Reach me at: **chaandanverma@gmail.com**
+## 📈 Activity
 
----
-
-## 🛠️ Languages & Tools
-<p align="left"> 
-  <img src="https://skillicons.dev/icons?i=c,python,html,css,js,react,nextjs,nodejs,mongodb,firebase,tailwind,git,github,vscode" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chandanXcoder&theme=tokyonight" width="100%" alt="Contribution graph" />
 </p>
 
 ---
 
-## 📊 GitHub Contribution Graph
-<a href="https://github.com/chandanXcoder">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chandanXcoder&theme=tokyonight" width="100%" />
-</a>
-
----
-
-## 🌐 Connect with Me
-<p align="left">
-<a href="https://linkedin.com/in/your-profile" target="blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
-<a href="mailto:chaandanverma@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>
-<a href="https://github.com/chandanXcoder" target="blank"><img src="https://skillicons.dev/icons?i=github" height="40"/></a>
-<a href="https://www.instagram.com/__mr._chand__810__?igsh=MWRwamRxc3NvaG9tNw==" target="blank"><img src="https://skillicons.dev/icons?i=instagram" height="40"/></a>
+<p align="center">
+  Curious how I built something? <a href="mailto:chaandanverma@gmail.com">Ask me</a>, I'm happy to explain. 🙌
 </p>
-
----
-
-<h3 align="center">
-  Thanks for visiting! 🚀<br>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFA500&center=true&vCenter=true&width=435&lines=Keep+building+cool+stuff!;Follow+for+more+dev+journeys+%F0%9F%9A%80" />
-</h3>
-
----
