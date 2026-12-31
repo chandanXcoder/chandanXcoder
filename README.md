@@ -48,7 +48,7 @@
 
 ## 📊 GitHub Contribution Graph
 <a href="https://github.com/chandanXcoder">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chandanXcoder&bg_color=000000&color=ffffff&line=FFA500&point=ffffff&area=true&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chandanXcoder&theme=tokyonight" width="100%" />
 </a>
 
 ---
